@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psp-ieee9-mapping"
+version = "0.1.0"
+description = "IEEE 9-bus PSP generator-load allocation mapping experiments."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "matplotlib",
+  "pypower",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

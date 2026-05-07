@@ -1,0 +1,5 @@
+path_target,segments_checked,max_fixed_signature_segment_len,max_abs_second_difference
+alloc_G1_D5,1,111,3.552713678800501e-14
+loadshare_G1_D5,1,111,4.440892098500626e-16
+alloc_G1_D5,3,91,4.973799150320701e-14
+loadshare_G1_D5,3,91,0.000535497115384434
